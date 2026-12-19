@@ -1,0 +1,4 @@
+interface:
+  display_name: "self-introduction-1.0"
+  short_description: "结合简历和岗位JD，分轮追问、提炼匹配优势并生成面试自我介绍"
+  default_prompt: "使用 $self-introduction-1-0，结合我的简历和目标岗位JD，先向我提问，再撰写面试自我介绍。"
